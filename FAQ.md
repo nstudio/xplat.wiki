@@ -1,5 +1,3 @@
-## FAQ
-
 ### Why is there a package.json in some libs?
 ​
 For `scss` package imports across shared code and projects.
