@@ -1,4 +1,4 @@
-# Steps for adding an Electron app to your workspace
+# Add an Electron app to your workspace
 
 xplat provides the ability to create an Electron app using any existing web app in your workspace. You have primarily 2 choices on how you'd like to interact with Electron in your workspace with this integration:
 
