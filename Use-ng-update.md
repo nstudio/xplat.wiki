@@ -7,7 +7,7 @@ For example, open the root `package.json` and remove:
 * `"@workspace/scss": "file:libs/scss",`
 * `"@workspace/web": "file:xplat/web",`
 
-You may have other 'file:' referenced dependencies and you'll need to also remove those. Just move them off to the side in a note.
+You may have other 'file:' referenced dependencies and you'll need to also remove those. Just move them off to the side in a note that you can add back in a moment.
 
 Next ensure you're using the latest [Nx](https://nrwl.io/nx).
 
