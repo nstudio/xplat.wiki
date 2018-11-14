@@ -1,6 +1,6 @@
 ## ng update
 
-Temporarily remove any `file:` referenced dependencies in your root `package.json` due to [this angular cli issue](https://github.com/angular/angular-cli/issues/10614).
+To use `ng update`, temporarily remove any `file:` referenced dependencies in your root `package.json` due to [this angular cli issue](https://github.com/angular/angular-cli/issues/10614).
 
 For example, open the root `package.json` and remove:
 
