@@ -1,6 +1,6 @@
 ## Group by app name
 
-The default for all the app generators adds the platform as a suffix to the name for clarity. ie:
+The default for all the app generators adds the platform as a prefix to the name for clarity. ie:
 
 ```
 apps/
